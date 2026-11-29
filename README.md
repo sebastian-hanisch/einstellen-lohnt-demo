@@ -394,7 +394,7 @@ Alle Zahlen und Formeln dieser README sind eigene Rechnung in diesem Modell, wo 
 
 ## Tests
 
-197 Tests, Laufzeit 43 bis 100 Sekunden mit `-n 4` (zwei Läufe auf dem Baurechner, der langsamere unter Last; Messung dieser README). Keine Mutationstests.
+202 Tests, Laufzeit 43 bis 100 Sekunden mit `-n 4` (zwei Läufe auf dem Baurechner, der langsamere unter Last; Messung dieser README). Keine Mutationstests.
 
 - **Kopie-Test der Basis** (`test_basis_kopie.py`): `esl_basis.py` gegen die Prüfwerte der Referenzfassung, SplitMix64 gegen veröffentlichte Prüfwerte.
 - **Kern von Hand** (`test_algorithm.py`): Mini-Instanz (Rechteck mit 6 Orten), Zugbewertung, **Zähltest** (Handzählung bei Budget 4 und ein unabhängiger Zähler der Aufrufe: genau 3 000), Stapelfassung gleich Einzelfassung, Skalierung, Randfälle.
