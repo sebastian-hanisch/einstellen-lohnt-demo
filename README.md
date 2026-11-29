@@ -1,7 +1,6 @@
 # Einstellen lohnt: Gitter, Zufallssuche und Racing bei gleichem Budget – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-einstellen-lohnt-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-einstellen-lohnt-demo.streamlit.app/)**
 
 Stück der Reihe **„Landschaften, Einstellung und Vergleich“** (Bereich Optimierung, Feld „Metaheuristiken und Suche“) in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Das Stück `landschaft-messen-demo` nimmt an, dass eine Landschaft exakt gegebene Werte hat (die Länge einer Tour ist ein Rechenergebnis). Diese Demo hebt die Annahme auf: Auch die Einstellungen eines Verfahrens bilden eine Landschaft, aber **jeder Wert ist der Ausgang eines verrauschten Laufs und kostet Budget**. Die Annahme, die dieses Stück stehen lässt, lautet „was nach einer Messung vorn liegt, liegt vorn“; wie stabil solche Urteile sind, ist Thema des Stücks zum ehrlichen Vergleichen (`vergleich-kippt-demo`).
 
@@ -455,4 +454,4 @@ Gebaut mit Streamlit, Plotly, NumPy und SciPy.
 
 ---
 
-Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html).
+Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zur Reihe: [Landschaften: Rauigkeit bis Verfahrenswahl](https://sebastianhanisch.net/konzepte-landschaften-einstellung-vergleich.html).
